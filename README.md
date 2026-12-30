@@ -12,7 +12,7 @@ Mine one coin across your rig or assign a different coin to each GPU.
 
 </div>
 
-[![Mouillay GPU Miner on Windows with TENRAI selected and two GPUs ready to start](https://poolmouillay.com/downloads/gpu/screenshots/gpu-interface-1.27.1.png)](https://poolmouillay.com/miners/gpu/#readme)
+[![Mouillay GPU Miner on Windows with TENRAI selected and two GPUs ready to start](./gpu-interface-1.27.1.png)](https://poolmouillay.com/miners/gpu/#readme)
 
 *Windows GUI 1.27.1 showing an RTX 5070 and an RTX 3070 before mining starts.*
 
