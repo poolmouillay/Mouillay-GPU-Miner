@@ -20,12 +20,12 @@ Mine one coin across your rig or assign a different coin to each GPU.
 
 | Platform | Package | Start here |
 | --- | --- | --- |
-| Windows x64 | [GUI and console](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.5/Mouillay-GPU-Miner-1.27.5-windows.zip) | Extract the ZIP and open `MouillayGPUMinerGUI.exe` |
-| Linux x86-64 | [Console](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.5/Mouillay-GPU-Miner-1.27.5-linux-x86_64.tar.gz) | Extract the archive on a system with glibc 2.35 or later |
-| Docker · Linux amd64 | [Container image](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.5/Mouillay-GPU-Miner-1.27.5-docker-linux-amd64.tar.gz) | Load the image with [Docker](#docker) |
-| HiveOS | [Custom miner](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.5/mouillay-1.27.5.tar.gz) | Copy the [installation URL](#hiveos) into your Flight Sheet |
+| Windows x64 | [GUI and console](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.6/Mouillay-GPU-Miner-1.27.6-windows.zip) | Extract the ZIP and open `MouillayGPUMinerGUI.exe` |
+| Linux x86-64 | [Console](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.6/Mouillay-GPU-Miner-1.27.6-linux-x86_64.tar.gz) | Extract the archive on a system with glibc 2.35 or later |
+| Docker · Linux amd64 | [Container image](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.6/Mouillay-GPU-Miner-1.27.6-docker-linux-amd64.tar.gz) | Load the image with [Docker](#docker) |
+| HiveOS | [Custom miner](https://github.com/poolmouillay/Mouillay-GPU-Miner/releases/download/v1.27.6/mouillay-1.27.6.tar.gz) | Copy the [installation URL](#hiveos) into your Flight Sheet |
 
-These packages are for **1.27.5**. The miner detects CPU capabilities automatically. GitHub’s “Source code” archives contain only the repository documentation.
+These packages are for **1.27.6**. The miner detects CPU capabilities automatically. GitHub’s “Source code” archives contain only the repository documentation.
 
 ## Windows GUI
 
@@ -116,8 +116,8 @@ Run `.\MouillayMiner.exe --mixed-config mixed-mining.json` on Windows or `./Moui
 On a Linux host with NVIDIA GPU access configured for Docker, load the image and run TENRAI with your own wallet.
 
 ```bash
-docker load -i Mouillay-GPU-Miner-1.27.5-docker-linux-amd64.tar.gz
-docker run --rm --gpus all mouillay-gpu-miner:1.27.5 --algorithm TENRAI --devices all --user YOUR_TRAI_ADDRESS.rig1
+docker load -i Mouillay-GPU-Miner-1.27.6-docker-linux-amd64.tar.gz
+docker run --rm --gpus all mouillay-gpu-miner:1.27.6 --algorithm TENRAI --devices all --user YOUR_TRAI_ADDRESS.rig1
 ```
 
 ## HiveOS
@@ -127,7 +127,7 @@ Select your wallet, set **Pool** to **Configure in miner** and choose **Custom**
 | Flight Sheet field | Value |
 | --- | --- |
 | Miner name | `mouillay` |
-| Installation URL | `https://poolmouillay.com/downloads/gpu/1.27.5/mouillay-1.27.5.tar.gz` |
+| Installation URL | `https://poolmouillay.com/downloads/gpu/1.27.6/mouillay-1.27.6.tar.gz` |
 | Hash algorithm | `pearlhash` |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `poolmouillay.com:3360` |
